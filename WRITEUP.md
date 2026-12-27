@@ -1,6 +1,6 @@
 # Building a real-data agentic app: notes from Home Helper
 
-> Repo: [iaj6/home-project-agent](https://github.com/iaj6/home-project-agent) · Live: [home-helper-706a8.web.app](https://home-helper-706a8.web.app)
+> Repo: [iaj6/home-project-agent](https://github.com/iaj6/home-project-agent) · The hosted demo is retired; the code still runs under your own accounts.
 
 The product is a wrapper. Describe a home project, watch a four-phase Claude tool-use loop run live, get a sourced "Project Blueprint" with real Home Depot prices and regional labor cost ranges.
 
