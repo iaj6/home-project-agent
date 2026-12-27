@@ -4,8 +4,7 @@ An agentic home-improvement project planner. Describe a project, watch a four-ph
 
 The product is a wrapper. The interesting stuff is the engineering underneath — see [`WRITEUP.md`](WRITEUP.md) for the pattern walkthrough.
 
-> **Live demo:** [home-helper-706a8.web.app](https://home-helper-706a8.web.app)
-> **Status:** fun POC, not a startup. MIT licensed.
+> **Status:** retired. The hosted demo is switched off, and the code stays here to read, fork or run yourself. It was built as a fun POC and shown at AI Tinkerers Boston in May 2026. MIT licensed.
 
 ---
 
@@ -84,4 +83,4 @@ Highest-value areas (financial logic, SSRF guard, OIDC token minting) all have c
 
 MIT. Use it, fork it, learn from it.
 
-This is a personal project. No support promised, no roadmap, no PRs gatekept. If you find a bug or build something interesting on top, open an issue or a PR and I'll look.
+This was a personal project and it's no longer maintained. Dependencies aren't being updated, so refresh them before you deploy your own copy.
