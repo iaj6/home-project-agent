@@ -16,7 +16,7 @@
     "cassette:record": "CASSETTE_MODE=record tsx scripts/record-cassettes.ts"
   },
   "engines": {
-    "node": "20"
+    "node": "22"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.93.0",
